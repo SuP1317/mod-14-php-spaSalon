@@ -1,0 +1,23 @@
+{
+    "Anna": {
+        "password": "$2y$10$X.Jr38IVd16GS.1jDrm\/leB6L0npiJwqAHk5WxVY2bhAZZmfVAzdG",
+        "birthdate": "1990-10-10",
+        "created": "2025-12-25",
+        "last_login": "2025-12-25 23:02:47",
+        "discount_start": "2025-12-25 23:02:47"
+    },
+    "Anna11": {
+        "password": "$2y$10$iPrmWcJ19Wt.kuLizqiTR.Bp3T5DU0uZjQKIhUB.BC0eFvAIQBeZu",
+        "birthdate": "1990-10-10",
+        "created": "2025-12-25",
+        "last_login": "2025-12-25 23:05:42",
+        "discount_start": "2025-12-25 23:05:42"
+    },
+    "Anna1": {
+        "password": "$2y$10$iAA\/8nq6TkvyPYWOgiwG8.pMpRmHVWFdjpa08WwWBOa85zwiBloZG",
+        "birthdate": "1995-12-27",
+        "created": "2025-12-27",
+        "last_login": "2025-12-27 22:16:46",
+        "discount_start": "2025-12-27 22:16:46"
+    }
+}
